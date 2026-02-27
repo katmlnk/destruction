@@ -1,0 +1,8 @@
+#set vix lookback period:
+
+self._vix_period = 10
+
+#even newer and experimental function that tries to wait out "bad" market
+def calcvix(self):
+
+def BADMARKET(self):
